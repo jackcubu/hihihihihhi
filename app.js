@@ -1,5 +1,5 @@
 (() => {
-  const data = [...new Map([...(window.MANGA_DATA || []), ...(window.MANGA_AUTO_DATA || [])].map(m => [m.slug, m])).values()];
+  const data = window.MANGA_DATA || [];
   let featuredTimer = null;
   const genres = [...new Set(data.flatMap(m => m.genres || []))].sort((a,b)=>a.localeCompare(b));
   const app = document.getElementById('app');
