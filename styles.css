@@ -289,3 +289,21 @@ body.modal-open { overflow:hidden; }
   .detail-title-row h1 { font-size:25px; }
   .detail-title-row .detail-status { font-size:10px; }
 }
+.reader-content.mode-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    font-size: 0;
+    line-height: 0;
+}
+
+.reader-content.mode-vertical img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: top;
+    flex-shrink: 0;
+}
