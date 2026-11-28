@@ -15,16 +15,16 @@ window.MANGA_DATA = [
     "featured": true,
     "hot": false,
     "cover": "manga/TMAD/cover.png",
-    "createdAt": "2026-11-21T01:39:58+00:00",
-    "updatedAt": "2026-11-28T14:00:21.625183+00:00",
+    "createdAt": "2026-11-28T21:08:47+07:00",
+    "updatedAt": "2026-11-28T21:08:47+07:00",
     "chapters": [
       {
         "id": "TMAD/c10",
         "slug": "c10",
         "chapterNumber": 10,
         "title": "",
-        "createdAt": "2026-11-26T01:27:44+00:00",
-        "updatedAt": "2026-11-26T01:45:40+00:00",
+        "createdAt": "2026-11-28T21:08:47+07:00",
+        "updatedAt": "2026-11-28T21:08:47+07:00",
         "pages": [
           {
             "pageNumber": 1,
@@ -177,8 +177,8 @@ window.MANGA_DATA = [
         "slug": "c11",
         "chapterNumber": 11,
         "title": "",
-        "createdAt": "2026-11-21T01:39:58+00:00",
-        "updatedAt": "2026-11-24T23:21:56+00:00",
+        "createdAt": "2026-11-28T21:08:47+07:00",
+        "updatedAt": "2026-11-28T21:08:47+07:00",
         "pages": [
           {
             "pageNumber": 1,
@@ -194,174 +194,182 @@ window.MANGA_DATA = [
           },
           {
             "pageNumber": 4,
-            "imageUrl": "manga/TMAD/c11/4.jpg"
+            "imageUrl": "manga/TMAD/c11/4-1.jpg"
           },
           {
             "pageNumber": 5,
-            "imageUrl": "manga/TMAD/c11/5.jpg"
+            "imageUrl": "manga/TMAD/c11/4-2.jpg"
           },
           {
             "pageNumber": 6,
-            "imageUrl": "manga/TMAD/c11/6.jpg"
+            "imageUrl": "manga/TMAD/c11/5.jpg"
           },
           {
             "pageNumber": 7,
-            "imageUrl": "manga/TMAD/c11/7.jpg"
+            "imageUrl": "manga/TMAD/c11/6.jpg"
           },
           {
             "pageNumber": 8,
-            "imageUrl": "manga/TMAD/c11/8.jpg"
+            "imageUrl": "manga/TMAD/c11/7.jpg"
           },
           {
             "pageNumber": 9,
-            "imageUrl": "manga/TMAD/c11/9.jpg"
+            "imageUrl": "manga/TMAD/c11/8.jpg"
           },
           {
             "pageNumber": 10,
-            "imageUrl": "manga/TMAD/c11/10.jpg"
+            "imageUrl": "manga/TMAD/c11/9.jpg"
           },
           {
             "pageNumber": 11,
-            "imageUrl": "manga/TMAD/c11/11.jpg"
+            "imageUrl": "manga/TMAD/c11/10.jpg"
           },
           {
             "pageNumber": 12,
-            "imageUrl": "manga/TMAD/c11/12.jpg"
+            "imageUrl": "manga/TMAD/c11/11.jpg"
           },
           {
             "pageNumber": 13,
-            "imageUrl": "manga/TMAD/c11/13.jpg"
+            "imageUrl": "manga/TMAD/c11/12.jpg"
           },
           {
             "pageNumber": 14,
-            "imageUrl": "manga/TMAD/c11/14.jpg"
+            "imageUrl": "manga/TMAD/c11/13.jpg"
           },
           {
             "pageNumber": 15,
-            "imageUrl": "manga/TMAD/c11/15.jpg"
+            "imageUrl": "manga/TMAD/c11/14.jpg"
           },
           {
             "pageNumber": 16,
-            "imageUrl": "manga/TMAD/c11/16.jpg"
+            "imageUrl": "manga/TMAD/c11/15.jpg"
           },
           {
             "pageNumber": 17,
-            "imageUrl": "manga/TMAD/c11/17.jpg"
+            "imageUrl": "manga/TMAD/c11/16.jpg"
           },
           {
             "pageNumber": 18,
-            "imageUrl": "manga/TMAD/c11/18.jpg"
+            "imageUrl": "manga/TMAD/c11/17.jpg"
           },
           {
             "pageNumber": 19,
-            "imageUrl": "manga/TMAD/c11/19.jpg"
+            "imageUrl": "manga/TMAD/c11/18.jpg"
           },
           {
             "pageNumber": 20,
-            "imageUrl": "manga/TMAD/c11/20.jpg"
+            "imageUrl": "manga/TMAD/c11/19.jpg"
           },
           {
             "pageNumber": 21,
-            "imageUrl": "manga/TMAD/c11/21.jpg"
+            "imageUrl": "manga/TMAD/c11/20.jpg"
           },
           {
             "pageNumber": 22,
-            "imageUrl": "manga/TMAD/c11/22.jpg"
+            "imageUrl": "manga/TMAD/c11/21-1.jpg"
           },
           {
             "pageNumber": 23,
-            "imageUrl": "manga/TMAD/c11/23.jpg"
+            "imageUrl": "manga/TMAD/c11/21-2.jpg"
           },
           {
             "pageNumber": 24,
-            "imageUrl": "manga/TMAD/c11/24.jpg"
+            "imageUrl": "manga/TMAD/c11/22.jpg"
           },
           {
             "pageNumber": 25,
-            "imageUrl": "manga/TMAD/c11/25.jpg"
+            "imageUrl": "manga/TMAD/c11/23.jpg"
           },
           {
             "pageNumber": 26,
-            "imageUrl": "manga/TMAD/c11/26.jpg"
+            "imageUrl": "manga/TMAD/c11/24.jpg"
           },
           {
             "pageNumber": 27,
-            "imageUrl": "manga/TMAD/c11/27.jpg"
+            "imageUrl": "manga/TMAD/c11/25.jpg"
           },
           {
             "pageNumber": 28,
-            "imageUrl": "manga/TMAD/c11/28.jpg"
+            "imageUrl": "manga/TMAD/c11/26.jpg"
           },
           {
             "pageNumber": 29,
-            "imageUrl": "manga/TMAD/c11/29.jpg"
+            "imageUrl": "manga/TMAD/c11/27.jpg"
           },
           {
             "pageNumber": 30,
-            "imageUrl": "manga/TMAD/c11/30.jpg"
+            "imageUrl": "manga/TMAD/c11/28.jpg"
           },
           {
             "pageNumber": 31,
-            "imageUrl": "manga/TMAD/c11/31.jpg"
+            "imageUrl": "manga/TMAD/c11/29.jpg"
           },
           {
             "pageNumber": 32,
-            "imageUrl": "manga/TMAD/c11/32.jpg"
+            "imageUrl": "manga/TMAD/c11/30.jpg"
           },
           {
             "pageNumber": 33,
-            "imageUrl": "manga/TMAD/c11/33.jpg"
+            "imageUrl": "manga/TMAD/c11/31.jpg"
           },
           {
             "pageNumber": 34,
-            "imageUrl": "manga/TMAD/c11/34jpg.jpg"
+            "imageUrl": "manga/TMAD/c11/32.jpg"
           },
           {
             "pageNumber": 35,
-            "imageUrl": "manga/TMAD/c11/35.jpg"
+            "imageUrl": "manga/TMAD/c11/33.jpg"
           },
           {
             "pageNumber": 36,
-            "imageUrl": "manga/TMAD/c11/36jpg.jpg"
+            "imageUrl": "manga/TMAD/c11/34jpg.jpg"
           },
           {
             "pageNumber": 37,
-            "imageUrl": "manga/TMAD/c11/37.jpg"
+            "imageUrl": "manga/TMAD/c11/35.jpg"
           },
           {
             "pageNumber": 38,
-            "imageUrl": "manga/TMAD/c11/38.jpg"
+            "imageUrl": "manga/TMAD/c11/36jpg.jpg"
           },
           {
             "pageNumber": 39,
-            "imageUrl": "manga/TMAD/c11/39.jpg"
+            "imageUrl": "manga/TMAD/c11/37.jpg"
           },
           {
             "pageNumber": 40,
-            "imageUrl": "manga/TMAD/c11/40.jpg"
+            "imageUrl": "manga/TMAD/c11/38.jpg"
           },
           {
             "pageNumber": 41,
-            "imageUrl": "manga/TMAD/c11/41.jpg"
+            "imageUrl": "manga/TMAD/c11/39.jpg"
           },
           {
             "pageNumber": 42,
-            "imageUrl": "manga/TMAD/c11/42.jpg"
+            "imageUrl": "manga/TMAD/c11/40.jpg"
           },
           {
             "pageNumber": 43,
-            "imageUrl": "manga/TMAD/c11/43.jpg"
+            "imageUrl": "manga/TMAD/c11/41.jpg"
           },
           {
             "pageNumber": 44,
-            "imageUrl": "manga/TMAD/c11/44.jpg"
+            "imageUrl": "manga/TMAD/c11/42.jpg"
           },
           {
             "pageNumber": 45,
-            "imageUrl": "manga/TMAD/c11/45.jpg"
+            "imageUrl": "manga/TMAD/c11/43.jpg"
           },
           {
             "pageNumber": 46,
+            "imageUrl": "manga/TMAD/c11/44.jpg"
+          },
+          {
+            "pageNumber": 47,
+            "imageUrl": "manga/TMAD/c11/45.jpg"
+          },
+          {
+            "pageNumber": 48,
             "imageUrl": "manga/TMAD/c11/46.jpg"
           }
         ]
